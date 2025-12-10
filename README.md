@@ -1,48 +1,54 @@
-# 👋 Hi, I'm Satyam Kumar
+<h2 align="center">👋 Hi, I'm Satyam Kumar</h2>
 
-🎓 B.Sc Computer Science Student  
-💻 Aspiring Software Engineer  
-📚 Learning DSA & Web Development  
-🚀 Building projects and improving problem-solving skills
-
----
-
-### 🔥 What I'm Working On
-- Strengthening Data Structures & Algorithms
-- Learning Full Stack Web Development
-- Working on beginner-friendly projects
+<p align="center">
+🎓 B.Sc Computer Science Student | 💻 Aspiring Software Engineer  
+<br>
+📚 Learning DSA & Full Stack Development | 🚀 Building projects & improving problem-solving
+</p>
 
 ---
 
-### 🛠️ Tech Stack I Use
-- **Languages:** C/C++, HTML, CSS, JavaScript  
-- **Learning:** React.js, Node.js, Git/GitHub
+## 🔥 About Me
+- 🌱 Currently learning **Data Structures & Algorithms**
+- 💻 Exploring **Web Development**
+- ✨ Passionate about solving problems & creating projects
+- 🎯 Goal: Become a **Software Engineer**
 
 ---
 
-### 📌 Projects (Coming Soon ✨)
+## 🛠️ Tech Stack & Tools
+
+<p align="left">
+  ✔ C / C++ <br>
+  ✔ HTML / CSS / JavaScript <br>
+  ✔ Learning React.js, Node.js <br>
+  ✔ Git & GitHub
+</p>
+
+---
+
+## 📌 Projects (Coming Soon ✨)
 - Portfolio Website  
 - To-Do App  
 - Calculator  
 - Blog Website  
 - Sorting Visualizer  
 
-*(I will update as I build more projects!)*
+🚧 *More projects will be added as I learn and grow!*
 
 ---
 
-### 🌱 Goals for 2025
-- Become proficient in DSA & Web Dev  
-- Contribute to Open Source  
-- Build real-world projects  
-- Land an internship opportunity  
+## 🌟 GitHub Stats  
+
+> ⚠️ Stats will appear automatically once repositories and contributions increase.
 
 ---
 
-### 📫 Connect With Me  
-📍 LinkedIn: *(Add hyperlink to your profile)*  
-📧 Email: satyamkumar12223242@gmail.com  
+## 📫 Connect With Me
+
+📍 **LinkedIn:** [Click Here](https://www.linkedin.com/in/satyam-kumar-17a5a7378/)  
+📧 **Email:** satyamkumar12223242@gmail.com  
 
 ---
 
-⭐ *Thanks for visiting my profile! Feel free to explore and connect 🤝*
+<h4 align="center">⭐ Thanks for visiting my profile! Feel free to connect 🤝</h4>
