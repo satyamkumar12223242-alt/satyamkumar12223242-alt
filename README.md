@@ -1,16 +1,48 @@
-## Hi there 👋
+# 👋 Hi, I'm Satyam Kumar
 
-<!--
-**satyamkumar12223242-alt/satyamkumar12223242-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc Computer Science Student  
+💻 Aspiring Software Engineer  
+📚 Learning DSA & Web Development  
+🚀 Building projects and improving problem-solving skills
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔥 What I'm Working On
+- Strengthening Data Structures & Algorithms
+- Learning Full Stack Web Development
+- Working on beginner-friendly projects
+
+---
+
+### 🛠️ Tech Stack I Use
+- **Languages:** C/C++, HTML, CSS, JavaScript  
+- **Learning:** React.js, Node.js, Git/GitHub
+
+---
+
+### 📌 Projects (Coming Soon ✨)
+- Portfolio Website  
+- To-Do App  
+- Calculator  
+- Blog Website  
+- Sorting Visualizer  
+
+*(I will update as I build more projects!)*
+
+---
+
+### 🌱 Goals for 2025
+- Become proficient in DSA & Web Dev  
+- Contribute to Open Source  
+- Build real-world projects  
+- Land an internship opportunity  
+
+---
+
+### 📫 Connect With Me  
+📍 LinkedIn: *(Add hyperlink to your profile)*  
+📧 Email: satyamkumar12223242@gmail.com  
+
+---
+
+⭐ *Thanks for visiting my profile! Feel free to explore and connect 🤝*
